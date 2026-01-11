@@ -42,4 +42,5 @@ export class ProductEmag extends Document {
   link: string;
 }
 
-export const ProductsEmagSettingsSchema = SchemaFactory.createForClass(ProductEmag);
+export const ProductsEmagSettingsSchema =
+  SchemaFactory.createForClass(ProductEmag);
