@@ -91,7 +91,9 @@ export class AuthController {
     const existingEmail: User = await this.userService.findByEmail(body.email);
     if (!existingEmail) {
       try {
-        const newPass: string = await this.authService.hashAndEncodePass(body.password);
+        const newPass: string = await this.authService.hashAndEncodePass(
+          body.password,
+        );
         const result = await this.userService.create({
           ...body,
           password: newPass,
